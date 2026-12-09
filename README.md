@@ -1,125 +1,23 @@
-## Hi there 👋
-#  SisterKrone here!
+# Luís Cláudio de Jesus Neves · SisterKrone
 
-**`FullStack Developer`**
+I’m a full-stack developer in Salvador, Brazil, with a degree in Systems Analysis and Development. I’m looking for a **junior web developer role** where I can work on front-end interfaces, back-end APIs, or both.
 
-My name is Luís Cláudio, and I hold a degree in Systems Analysis and Development. I have been deeply dedicated to studying and practicing technologies such as JavaScript, TypeScript, Node.js, React, relational databases, RESTful APIs, and Git, always applying best practices in development and scalability.
+My projects range from a quiz built with React to an order management API that tracks which items are reserved and which are still available for sale.
 
+## Featured projects
 
+- **[Empadas Doron](https://github.com/SisterKrone/empadas-doron)** — An API for managing savory snack orders. It records production, reserves stock when an order is placed, and deducts items from inventory when the customer picks them up. Built with TypeScript, NestJS, and PostgreSQL.
+- **[Quiz do Luís](https://github.com/SisterKrone/Quiz_Game_ReactJS)** — A multiple-choice quiz that lets players move between questions, revise their answers, and review their results. Built with React and JavaScript.
+- **[Pomodoro API](https://github.com/SisterKrone/My_Pomodoro_backend)** — A REST API for starting and stopping focus sessions and retrieving session history. Built with Node.js and Express, using Prisma and SQLite for storage.
 
----
+## Technology stack
 
-### 🤖 Linguagens e Tecnologias
+- **Languages** · JavaScript, TypeScript, SQL
+- **Front end** · React, Next.js, HTML, CSS, Tailwind CSS, Bootstrap, jQuery
+- **Back end** · [Node.js](https://nodejs.org), [Express](https://expressjs.com), NestJS, RESTful APIs
+- **Databases and ORM** · PostgreSQL, [SQLite](https://www.sqlite.org/), Prisma
+- **Development tools** · Git, Docker Compose
 
-<img 
-    align="left" 
-    alt="HTML"
-    title="HTML" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="CSS" 
-    title="CSS"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="JavaScript" 
-    title="JavaScript"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="TypeScript"
-    title="TypeScript" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="React"
-    title="React" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Next.js" 
-    title="Next.js"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Bootstrap"
-    title="Bootstrap" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Tailwind" 
-    title="Tailwind"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" 
-/>
+## Contact
 
-<img 
-    align="left" 
-    alt="JQuery" 
-    title="JQuery"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jquery/jquery-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Git" 
-    title="Git"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
-/>
-
- <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> 
-
- 
- <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> 
- </a> 
-
- <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> 
-
-<br/>
-<br/>
-
-### 📊 Estatísticas
-
-<p>
-  <img 
-    align="left" 
-    alt="GitHub Stats" 
-    height="200" 
-    style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api?username=SisterKrone&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
-  />
-
-<img 
-      align="left" 
-      alt="GitHub Stats" 
-      height="200" 
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=SisterKrone&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" 
-  />
-
-</p>
+[LinkedIn](https://www.linkedin.com/in/luís-cláudio-54a15414a) · [GitHub contributions and activity](https://github.com/SisterKrone#js-contribution-activity)
