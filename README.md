@@ -1,4 +1,4 @@
-# Luís Cláudio de Jesus Neves · SisterKrone
+# Luís Cláudio · SisterKrone
 
 **Desenvolvedor full stack em busca de uma vaga júnior** · Salvador, BA
 
