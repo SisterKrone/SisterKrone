@@ -28,8 +28,8 @@ Sou graduado em Análise e Desenvolvimento de Sistemas. Meus projetos combinam i
 ## Estatísticas do GitHub
 
 <p>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=sisterKrone&amp;show_icons=true&amp;theme=tokyonight&amp;locale=pt-br&amp;hide_border=true" alt="Estatísticas públicas de SisterKrone no GitHub">
-  <img width="46%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sisterKrone&amp;layout=compact&amp;langs_count=6&amp;theme=tokyonight&amp;locale=pt-br&amp;hide_border=true" alt="Linguagens mais presentes nos repositórios públicos de SisterKrone">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=SisterKrone&amp;show_icons=true&amp;theme=tokyonight&amp;locale=pt-br&amp;hide_border=true" alt="Estatísticas públicas de SisterKrone no GitHub">
+  <img width="46%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SisterKrone&amp;layout=compact&amp;langs_count=6&amp;theme=tokyonight&amp;locale=pt-br&amp;hide_border=true" alt="Linguagens mais presentes nos repositórios públicos de SisterKrone">
 </p>
 
 [Ver histórico de contribuições no GitHub](https://github.com/SisterKrone#js-contribution-activity)
